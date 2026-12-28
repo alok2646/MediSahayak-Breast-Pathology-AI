@@ -1,5 +1,7 @@
 # MediSahayak · Explainable breast pathology AI
 
+[**Open the live bilingual demo →**](https://medisahayak-demo.vercel.app) · [Public repository](https://github.com/alok2646/MediSahayak-Breast-Pathology-AI)
+
 **Alok Kumar** · [GitHub](https://github.com/alok2646) · Research software for IDC patch classification
 
 [Download the offline presentation](https://github.com/alok2646/MediSahayak-Breast-Pathology-AI/raw/main/OFFLINE_PRESENTATION.html) · [Five-minute demonstration](PRESENTATION.md) · [Verification notes](VERIFICATION.md)
