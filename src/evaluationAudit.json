@@ -1,0 +1,89 @@
+{
+  "lineage": {
+    "original": {
+      "train": 195,
+      "val": 42,
+      "test": 42,
+      "testInTrain": 0,
+      "testInVal": 0,
+      "valInTrain": 0
+    },
+    "integration": {
+      "train": 279,
+      "val": 270,
+      "test": 274,
+      "testInTrain": 274,
+      "testInVal": 266,
+      "valInTrain": 270
+    },
+    "mapped": {
+      "train": {
+        "train": 6679,
+        "test": 1615,
+        "val": 1506
+      },
+      "val": {
+        "train": 1475,
+        "val": 305,
+        "test": 320
+      },
+      "test": {
+        "test": 307,
+        "val": 316,
+        "train": 1461
+      }
+    }
+  },
+  "original": {
+    "matrix": [
+      [
+        29557,
+        2679
+      ],
+      [
+        2646,
+        10348
+      ]
+    ],
+    "scores": {
+      "accuracy": 0.8822684059252708,
+      "precision": 0.794350195747294,
+      "recall": 0.7963675542558104,
+      "f1": 0.7953575957880173,
+      "roc_auc": 0.9341282258366864
+    },
+    "count": 45230,
+    "ledgerAuc": 0.9341282174809632,
+    "checkpoint": "hybrid_stable_best_model.pth",
+    "version": "483bc2da5c951908cbff1156b9af29e10e713bcdfc622e8f4fd6f640c5e60e97",
+    "split": "dataset_patient_split/test",
+    "evaluator": "evaluate_hybrid.py"
+  },
+  "integration": {
+    "checkpoint": "b3_swin_best_model.pth",
+    "version": "fe884a8e54320d108ba65d176162885d07fe8fa71e6120531d67b317c7fbf82d",
+    "counts": {
+      "files": 4200,
+      "augmented": 2100,
+      "wrongSize": 16,
+      "eligible": 2084
+    },
+    "split": "dataset_base_final/test",
+    "evaluator": "evaluate_test_set.py"
+  },
+  "sources": {
+    "hybrid_test_metrics.csv": "ee689bdd23960d415378e84a29744ee24cb8ceafda380f7d5dfa09593913ffa4",
+    "classification_report.txt": "ecbbf5a01e6b6125104e51ffe37216034c638745826cfc917fa41a05ed797ef9",
+    "all_xai_predictions.csv": "b64db1056b54cc34341bb8d04eb41ba7ede419170898607a45c8583d143d3ace",
+    "hybrid_confusion_matrix.png": "e978cc3b8f3d1253b6640aa9ae9ea404a9d2ccccb145414227cc9293ef5ffc66",
+    "evaluate_hybrid.py": "b353090543bfb002621294d91685f6b0751b4493f81a488dc6ac2fef03beb5cc",
+    "patient_split.py": "15f8a5863d0fd17231fbd6179aba8e603035cb95c4b314b487d8d1d02a268045",
+    "select_base_7000.py": "c52495bb32e538d15f97a3813f43647dad342a184b0a0c9f067eae0efda10391",
+    "select_xai_samples_hybrid.py": "f595415d170a2e9031484968c89e1cb53b3338b666784935eaad7a9b664f9047",
+    "create_validation_split.py": "76fae06fbdda126447b61d41d42eed2511768c19ea9362ac5d61964d6f26d01a",
+    "train_b3_swin.py": "6b9a42442a220eeebcde5550c8f44a430d5ad3e50daff0ead615c73ff63f815f",
+    "train_hybrid.py": "d04b14696b34a240de776c3eb3ef46db9ff6eff0c9d05c5852d832049710fbcc",
+    "evaluation_report.json": "b2f6573a98d19e4190bc35a3967f160148d2f696958bd2172def01e697070ad4",
+    "evaluate_test_set.py": "73ea29794ca9aa0475343caedcd47004b719196eba1a36c864a431eab520f12a"
+  }
+}
