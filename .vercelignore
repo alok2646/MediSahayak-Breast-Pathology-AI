@@ -1,0 +1,12 @@
+.env*
+.vercel/
+.git/
+node_modules/
+docs/
+OFFLINE_PRESENTATION.html
+*.md
+*.log
+*.pdf
+*.py
+*.pth
+*.sqlite*
